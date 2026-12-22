@@ -1,0 +1,16 @@
+{
+ "generated_at_utc": "2026-12-22T08:19:02Z",
+ "runner": "github-actions-test",
+ "sources": {
+  "binance_vision": "ok",
+  "okx_funding": "ok",
+  "okx_longshort": "ok"
+ },
+ "btc_usdt": {
+  "price": 45030.13,
+  "change_24h_pct": -1.299,
+  "volume_24h_btc": 23266.0293
+ },
+ "btc_funding_rate": 7.8377133308e-06,
+ "btc_long_short_ratio": 2.8
+}
