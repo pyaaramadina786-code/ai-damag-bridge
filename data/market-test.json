@@ -1,16 +1,103 @@
 {
- "generated_at_utc": "2026-12-22T21:16:38Z",
- "runner": "github-actions-test",
+ "generated_at_utc": "2026-12-22T22:05:16Z",
+ "runner": "github-actions",
+ "version": 2,
  "sources": {
   "binance_vision": "ok",
-  "okx_funding": "ok",
-  "okx_longshort": "ok"
+  "okx_funding_btc": "ok",
+  "okx_funding_eth": "ok",
+  "okx_longshort": "ok",
+  "okx_oi": "ok"
  },
+ "coins": {
+  "BTC": {
+   "price": 48362.6,
+   "change_24h_pct": 7.476
+  },
+  "ETH": {
+   "price": 1567.38,
+   "change_24h_pct": 5.931
+  },
+  "LTC": {
+   "price": 43.21,
+   "change_24h_pct": 3.596
+  },
+  "ADA": {
+   "price": 0.1316,
+   "change_24h_pct": 5.028
+  },
+  "XRP": {
+   "price": 0.788,
+   "change_24h_pct": 4.551
+  },
+  "ETC": {
+   "price": 5.07,
+   "change_24h_pct": 6.289
+  },
+  "LINK": {
+   "price": 8.019,
+   "change_24h_pct": 4.618
+  },
+  "ATOM": {
+   "price": 0.96,
+   "change_24h_pct": 6.667
+  },
+  "DOGE": {
+   "price": 0.0518,
+   "change_24h_pct": 8.414
+  },
+  "SOL": {
+   "price": 61.63,
+   "change_24h_pct": 6.682
+  },
+  "DOT": {
+   "price": 0.567,
+   "change_24h_pct": 2.717
+  },
+  "UNI": {
+   "price": 4.511,
+   "change_24h_pct": 5.152
+  },
+  "AVAX": {
+   "price": 5.897,
+   "change_24h_pct": 2.717
+  },
+  "AAVE": {
+   "price": 94.37,
+   "change_24h_pct": 3.204
+  },
+  "NEAR": {
+   "price": 2.267,
+   "change_24h_pct": 4.422
+  },
+  "FIL": {
+   "price": 0.465,
+   "change_24h_pct": 4.307
+  },
+  "INJ": {
+   "price": 5.137,
+   "change_24h_pct": 4.965
+  },
+  "OP": {
+   "price": 0.0646,
+   "change_24h_pct": 10.427
+  },
+  "ARB": {
+   "price": 0.1093,
+   "change_24h_pct": 5.502
+  },
+  "SUI": {
+   "price": 0.5854,
+   "change_24h_pct": 4.016
+  }
+ },
+ "breadth_up_pct": 100.0,
  "btc_usdt": {
-  "price": 47311.46,
-  "change_24h_pct": 5.26,
-  "volume_24h_btc": 25808.87322
+  "price": 48362.6,
+  "change_24h_pct": 7.476
  },
- "btc_funding_rate": 8.23305124095e-05,
- "btc_long_short_ratio": 2.58
+ "btc_funding_rate": 9.61014776069e-05,
+ "eth_funding_rate": 4.42326432397e-05,
+ "btc_long_short_ratio": 2.47,
+ "btc_oi_contracts": 3034935.8800000115
 }
