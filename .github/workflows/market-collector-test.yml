@@ -1,0 +1,29 @@
+name: market-collector-test
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: market-collector-test
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect market data
+        run: python3 collect_market.py
+      - name: Commit result
+        run: |
+          git config user.name "ai-damag-runner"
+          git config user.email "actions@github.com"
+          git add data/market-test.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "market-test update"
+            git push
+          fi
