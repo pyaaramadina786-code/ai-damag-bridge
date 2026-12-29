@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-29T16:30:58Z",
+ "generated_at_utc": "2026-12-29T17:27:56Z",
  "runner": "github-actions",
  "version": 2,
  "sources": {
@@ -11,93 +11,93 @@
  },
  "coins": {
   "BTC": {
-   "price": 48103.62,
-   "change_24h_pct": -0.417
+   "price": 48284.11,
+   "change_24h_pct": -0.788
   },
   "ETH": {
-   "price": 1542.42,
-   "change_24h_pct": 0.506
+   "price": 1547.45,
+   "change_24h_pct": -0.011
   },
   "LTC": {
-   "price": 40.0,
-   "change_24h_pct": 1.189
+   "price": 40.48,
+   "change_24h_pct": 1.862
   },
   "ADA": {
-   "price": 0.1222,
-   "change_24h_pct": 0.411
+   "price": 0.1234,
+   "change_24h_pct": 0.653
   },
   "XRP": {
-   "price": 0.7486,
-   "change_24h_pct": -0.966
+   "price": 0.752,
+   "change_24h_pct": -1.235
   },
   "ETC": {
-   "price": 4.64,
-   "change_24h_pct": 0.433
+   "price": 4.66,
+   "change_24h_pct": 0.215
   },
   "LINK": {
-   "price": 7.478,
-   "change_24h_pct": 0.782
+   "price": 7.53,
+   "change_24h_pct": 0.79
   },
   "ATOM": {
-   "price": 0.902,
-   "change_24h_pct": 0.782
+   "price": 0.908,
+   "change_24h_pct": 0.889
   },
   "DOGE": {
-   "price": 0.04601,
-   "change_24h_pct": -1.751
+   "price": 0.04639,
+   "change_24h_pct": -1.903
   },
   "SOL": {
-   "price": 59.53,
-   "change_24h_pct": 1.639
+   "price": 59.77,
+   "change_24h_pct": 0.929
   },
   "DOT": {
-   "price": 0.519,
-   "change_24h_pct": 0.973
+   "price": 0.523,
+   "change_24h_pct": 1.161
   },
   "UNI": {
-   "price": 4.618,
-   "change_24h_pct": 3.729
+   "price": 4.619,
+   "change_24h_pct": 3.844
   },
   "AVAX": {
-   "price": 5.545,
-   "change_24h_pct": 0.181
+   "price": 5.574,
+   "change_24h_pct": 0.234
   },
   "AAVE": {
-   "price": 94.55,
-   "change_24h_pct": 3.311
+   "price": 95.17,
+   "change_24h_pct": 3.401
   },
   "NEAR": {
-   "price": 2.257,
-   "change_24h_pct": 6.462
+   "price": 2.296,
+   "change_24h_pct": 7.945
   },
   "FIL": {
-   "price": 0.4372,
-   "change_24h_pct": 6.039
+   "price": 0.4374,
+   "change_24h_pct": 5.806
   },
   "INJ": {
-   "price": 4.958,
-   "change_24h_pct": 1.515
+   "price": 4.986,
+   "change_24h_pct": 1.963
   },
   "OP": {
-   "price": 0.0617,
-   "change_24h_pct": 4.399
+   "price": 0.0619,
+   "change_24h_pct": 4.561
   },
   "ARB": {
-   "price": 0.0964,
-   "change_24h_pct": 1.048
+   "price": 0.0968,
+   "change_24h_pct": 0.938
   },
   "SUI": {
-   "price": 0.5513,
-   "change_24h_pct": 1.305
+   "price": 0.5545,
+   "change_24h_pct": 1.242
   }
  },
- "breadth_up_pct": 85.0,
+ "breadth_up_pct": 80.0,
  "btc_usdt": {
-  "price": 48103.62,
-  "change_24h_pct": -0.417
+  "price": 48284.11,
+  "change_24h_pct": -0.788
  },
- "btc_funding_rate": 5.24474620072e-05,
- "eth_funding_rate": 4.03289734042e-05,
- "btc_long_short_ratio": 1.91,
- "btc_oi_contracts": 3409340.940000015
+ "btc_funding_rate": 7.74249315171e-05,
+ "eth_funding_rate": 5.51748026483e-05,
+ "btc_long_short_ratio": 1.93,
+ "btc_oi_contracts": 3415605.530000015
 }
